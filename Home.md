@@ -1,2 +1,2 @@
 ## 動作サンプル
-![app](https://user-images.githubusercontent.com/39085974/169861288-f989fe92-e6cc-4610-836b-a1617a91ae1b.gif)
+![app](https://user-images.githubusercontent.com/39085974/169861963-5f042f66-0730-4f13-848d-3e79673c44c6.gif)
